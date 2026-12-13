@@ -16,7 +16,7 @@ Everyone has a favourite way to react: a face, a tiny character, or an emoji tha
 
 > *What if you could design your own emoji collection?* 🫶
 
-Contributors create original emojis entirely in Figma. Starting from the very basics, each participant slowly builds a visual style of their own. Together, the submissions form a growing community-made emoji library.
+Contributors create original emojis entirely in Figma, and you can even make your own ones that don't exist on the emoji keyboard yet. Starting from the very basics, each participant slowly builds a visual style of their own. Together, the submissions form a growing community-made emoji library.
 
 Very demure. Very mindful. Very emoji. ✨
 
@@ -129,7 +129,7 @@ There's no such thing as a silly question. "How do I draw a circle?" is a great 
 
 Stay curious, and have fun with it. We can't wait to see what you make. 🌷
 
-Reacting ❤️ to everything you make,
+Reacting ❤️ to everything you make,<br>
 **Ameya N & Janhavi Ajay Shastri**
 
 ---

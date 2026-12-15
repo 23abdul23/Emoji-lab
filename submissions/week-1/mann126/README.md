@@ -11,3 +11,10 @@ Base character: I picked up the circle as my base as the generic emojis are circ
 Unique feature: I added round ears and a small tuft of styled hair above the head of friendly smiley 🙂, it increases the friendliness of the emoji which was intended for circular ones 
 
 **Figma Link : https://www.figma.com/design/v1yW1iQO5ywQIhUEbtVW24/OpenCode-Tasks?node-id=0-1&t=jeVaJVxPoXy6S3dO-1**
+
+**Day-03**
+Happy: 3 marks are used, 2 Dots and 1 curve and the curve gives the life to the emoji, the dots are important yet less of a expressive element. Even a slight shift of the straight line to downwards adds the happiness in the emoji
+Sad: 3 marks are used here too, 2 Dots and 1 curve and the curve gives the life to the emoji, same as the happy one. Even a slight shift of the straight line to upwards adds the sadness in the emoji
+Meh : When i tried even small shifts in the curve of the line i realized that it changes the expression of the emoji any way i go, hence the straight line for the mouth standed perfect for a "meh"
+
+**Figma Link : https://www.figma.com/design/v1yW1iQO5ywQIhUEbtVW24/OpenCode-Tasks?node-id=0-1&t=jeVaJVxPoXy6S3dO-1**

@@ -1,0 +1,21 @@
+# Shape Speaks - Day 01
+
+Circle: Feels friendly, soft and approachable.
+
+Square: Feels stable, serious and reliable.
+
+Triangle: Feels energetic, sharp and dynamic.
+
+## Figma Link
+https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=0-1&t=96eNRD7eIEXiqZiE-1
+
+## Day 2 - The Silhouette Test
+
+**Silhouette test:** All three shapes were easily recognizable without facial details. The triangle had the strongest and most distinctive outline.
+
+**Base character:** I chose the circle because it looks friendly, simple and approachable.
+
+**Unique feature:** I added two pointed cat ears to give the character a playful and recognizable identity, even as a completely black silhouette.
+
+**Figma link:**
+https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=18-60&t=GjiJjgR4XngEiR53-1

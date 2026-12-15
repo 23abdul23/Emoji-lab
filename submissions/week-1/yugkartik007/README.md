@@ -1,10 +1,6 @@
 # Emoji Lab — Week 1 (yugkartik007)
 
-## Day 01 — Shape Speaks
 
-Circle: friendly, soft and approachable.
-Square: stable, serious and reliable.
-Triangle: energetic, sharp and dynamic.
 
 ## Day 02 — The Silhouette Test
 

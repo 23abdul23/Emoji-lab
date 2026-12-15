@@ -1,3 +1,4 @@
+day-02-silhouette
 # Emoji Lab — Week 1 (yugkartik007)
 
 
@@ -10,4 +11,11 @@ Unique feature: a pair of round bear ears. They say "soft and huggable", they ke
 
 ## Figma Link
 
+# Shape Speaks — Day 01 (yugkartik007)
+
+Circle: friendly, soft and approachable.
+Square: stable, serious and reliable.
+Triangle: energetic, sharp and dynamic.
+
+## Figma Link
 https://www.figma.com/design/yM3qOnM4HDXynrByKPOh8X/Emoji-Lab

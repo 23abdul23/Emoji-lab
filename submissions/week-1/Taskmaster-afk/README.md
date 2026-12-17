@@ -16,3 +16,11 @@ Base character: Circle, because its round outline feels friendly and expressive 
 Unique feature: Added two tilted pointy ears (Union-merged into the head outline), giving the character a curious, playful, cat-like personality that stays instantly recognizable even as a tiny black shadow.
 
 Figma Link: https://www.figma.com/design/ujz8a0K1v3QcCctC4M1iLA/Untitled?node-id=0-1&t=lDHvjLwZPMgefHd0-1
+
+## Day 4 — Palette & Glow
+
+- **Figma Link:** https://www.figma.com/design/ujz8a0K1v3QcCctC4M1iLA/Untitled?node-id=23-2&t=nerO7D3iIuwRHQxg-1
+- **Palette:** `#FFF08A` (base light), `#FFD93D` (base mid), `#D99414` (base shadow), `#D9D9D9` (neutral), `#1E1E1E` (features)
+- **Light direction:** Top-left
+- **Highlight:** Placed a tilted pale cream (`#FFFDF2`) oval and a tiny secondary dot on the top-left of the forehead with a `3px` layer blur so the shine blends smoothly instead of looking like a harsh white patch.
+- **Shadow:** Added an inner shadow on the bottom-right (`X: -14, Y: -14`) using the deeper golden-amber shade (`#D99414`) with a `28px` blur so the shading stays warm and gives the face roundness.
